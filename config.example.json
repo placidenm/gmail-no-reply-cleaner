@@ -1,0 +1,8 @@
+{
+  "my_email": "your_email@gmail.com",
+  "label_name": "No Reply Sent - Over 5 Days",
+  "older_than_days": 5,
+  "max_threads": 100,
+  "archive_after_labeling": true,
+  "dry_run": true
+}
